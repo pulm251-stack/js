@@ -1,0 +1,395 @@
+// Sample data for the platform
+const data = {
+    universities: [
+        {
+            id: 1,
+            name: "Tech State University",
+            location: "New York, NY",
+            programs: ["Computer Science", "Engineering", "Business Administration"],
+            tuition: "$25,000/year",
+            tuitionValue: 25000,
+            rating: 4.5,
+            description: "Leading university in technology and innovation with state-of-the-art facilities.",
+            website: "www.techstate.edu",
+            students: "15,000+",
+            founded: "1985"
+        },
+        {
+            id: 2,
+            name: "Medical Sciences University",
+            location: "Boston, MA",
+            programs: ["Medicine", "Nursing", "Pharmacy", "Biology"],
+            tuition: "$45,000/year",
+            tuitionValue: 45000,
+            rating: 4.8,
+            description: "Premier medical school with world-class research facilities and teaching hospitals.",
+            website: "www.medsciences.edu",
+            students: "8,000+",
+            founded: "1920"
+        },
+        {
+            id: 3,
+            name: "Business & Arts College",
+            location: "Chicago, IL",
+            programs: ["Business", "Arts", "Design", "Marketing"],
+            tuition: "$18,000/year",
+            tuitionValue: 18000,
+            rating: 4.2,
+            description: "Creative institution focusing on business innovation and artistic excellence.",
+            website: "www.busarts.edu",
+            students: "12,000+",
+            founded: "1965"
+        },
+        {
+            id: 4,
+            name: "Science & Engineering Institute",
+            location: "San Francisco, CA",
+            programs: ["Engineering", "Science", "Mathematics", "Physics"],
+            tuition: "$32,000/year",
+            tuitionValue: 32000,
+            rating: 4.6,
+            description: "Research-focused institute with cutting-edge laboratories and industry partnerships.",
+            website: "www.scieng.edu",
+            students: "10,000+",
+            founded: "1978"
+        },
+        {
+            id: 5,
+            name: "Liberal Arts University",
+            location: "Portland, OR",
+            programs: ["Arts", "Literature", "History", "Philosophy"],
+            tuition: "$22,000/year",
+            tuitionValue: 22000,
+            rating: 4.3,
+            description: "Traditional liberal arts education with emphasis on critical thinking and creativity.",
+            website: "www.liberalarts.edu",
+            students: "7,500+",
+            founded: "1952"
+        },
+        {
+            id: 6,
+            name: "Global Business School",
+            location: "Miami, FL",
+            programs: ["Business", "International Relations", "Finance", "Economics"],
+            tuition: "$28,000/year",
+            tuitionValue: 28000,
+            rating: 4.4,
+            description: "International business school with global network and exchange programs.",
+            website: "www.globalbiz.edu",
+            students: "11,000+",
+            founded: "1990"
+        }
+    ],
+
+    schools: [
+        {
+            id: 1,
+            name: "Central High School",
+            location: "North Region",
+            locationRegion: "north",
+            courses: ["Science", "Arts", "Commerce"],
+            address: "123 Main Street, North District",
+            rating: 4.3,
+            description: "Well-established secondary school with excellent academic record.",
+            students: "1,200+",
+            founded: "1980",
+            facilities: ["Library", "Lab", "Sports Complex"]
+        },
+        {
+            id: 2,
+            name: "Riverside Secondary",
+            location: "South Region",
+            locationRegion: "south",
+            courses: ["Science", "Commerce"],
+            address: "456 River Road, South District",
+            rating: 4.1,
+            description: "Modern school focusing on STEM education and sports.",
+            students: "900+",
+            founded: "1995",
+            facilities: ["Computer Lab", "Science Lab", "Stadium"]
+        },
+        {
+            id: 3,
+            name: "Eastside Academy",
+            location: "East Region",
+            locationRegion: "east",
+            courses: ["Arts", "Commerce"],
+            address: "789 East Avenue, East District",
+            rating: 4.5,
+            description: "Creative arts-focused school with excellent college placement rates.",
+            students: "850+",
+            founded: "1988",
+            facilities: ["Art Studio", "Music Room", "Theater"]
+        },
+        {
+            id: 4,
+            name: "West Valley School",
+            location: "West Region",
+            locationRegion: "west",
+            courses: ["Science", "Arts"],
+            address: "321 Valley Drive, West District",
+            rating: 4.2,
+            description: "Community school with strong emphasis on holistic education.",
+            students: "1,000+",
+            founded: "1975",
+            facilities: ["Library", "Playground", "Cafeteria"]
+        },
+        {
+            id: 5,
+            name: "Metro International School",
+            location: "North Region",
+            locationRegion: "north",
+            courses: ["Science", "Arts", "Commerce"],
+            address: "555 Metro Boulevard, North District",
+            rating: 4.7,
+            description: "International curriculum school with modern teaching methods.",
+            students: "1,500+",
+            founded: "2005",
+            facilities: ["Smart Classrooms", "Lab", "Sports Complex", "Library"]
+        }
+    ],
+
+    tourism: [
+        {
+            id: 1,
+            name: "Grand Plaza Hotel",
+            type: "hotel",
+            location: "Downtown",
+            price: "$150/night",
+            priceCategory: "moderate",
+            priceValue: 150,
+            rating: 4.5,
+            description: "Luxury hotel in the heart of downtown with spectacular city views.",
+            amenities: ["Pool", "Spa", "Restaurant", "Free WiFi"],
+            contact: "+1 (555) 100-2000"
+        },
+        {
+            id: 2,
+            name: "Coastal Resort",
+            type: "hotel",
+            location: "Beachfront",
+            price: "$250/night",
+            priceCategory: "luxury",
+            priceValue: 250,
+            rating: 4.8,
+            description: "Beachfront paradise with private beach access and world-class amenities.",
+            amenities: ["Private Beach", "Water Sports", "Fine Dining", "Spa"],
+            contact: "+1 (555) 100-3000"
+        },
+        {
+            id: 3,
+            name: "Budget Inn",
+            type: "hotel",
+            location: "Airport Area",
+            price: "$60/night",
+            priceCategory: "budget",
+            priceValue: 60,
+            rating: 4.0,
+            description: "Affordable accommodation near the airport, perfect for quick stays.",
+            amenities: ["Free Parking", "WiFi", "Breakfast"],
+            contact: "+1 (555) 100-1000"
+        },
+        {
+            id: 4,
+            name: "Historic Museum",
+            type: "attraction",
+            location: "Cultural District",
+            price: "$15 entry",
+            priceCategory: "budget",
+            priceValue: 15,
+            rating: 4.6,
+            description: "Explore centuries of history through fascinating exhibits and artifacts.",
+            hours: "9 AM - 6 PM",
+            contact: "+1 (555) 200-1000"
+        },
+        {
+            id: 5,
+            name: "Adventure Park",
+            type: "attraction",
+            location: "Mountain View",
+            price: "$45 entry",
+            priceCategory: "moderate",
+            priceValue: 45,
+            rating: 4.7,
+            description: "Thrilling rides and attractions for the whole family.",
+            hours: "10 AM - 8 PM",
+            contact: "+1 (555) 200-2000"
+        },
+        {
+            id: 6,
+            name: "Fine Dining Restaurant",
+            type: "restaurant",
+            location: "Harbor District",
+            price: "$$$",
+            priceCategory: "luxury",
+            priceValue: 100,
+            rating: 4.9,
+            description: "Award-winning restaurant with panoramic harbor views and exquisite cuisine.",
+            cuisine: "International",
+            contact: "+1 (555) 300-1000"
+        },
+        {
+            id: 7,
+            name: "Local Eatery",
+            type: "restaurant",
+            location: "Main Street",
+            price: "$",
+            priceCategory: "budget",
+            priceValue: 20,
+            rating: 4.3,
+            description: "Authentic local cuisine in a cozy atmosphere.",
+            cuisine: "Local",
+            contact: "+1 (555) 300-2000"
+        }
+    ],
+
+    events: [
+        {
+            id: 1,
+            name: "Summer Music Festival",
+            type: "festival",
+            date: "2024-07-15",
+            dateDisplay: "July 15, 2024",
+            location: "City Park",
+            price: "$50",
+            priceValue: 50,
+            description: "Three-day music festival featuring top artists and bands.",
+            time: "12 PM - 11 PM",
+            organizer: "City Events",
+            contact: "+1 (555) 400-1000"
+        },
+        {
+            id: 2,
+            name: "New Year's Eve Party",
+            type: "party",
+            date: "2024-12-31",
+            dateDisplay: "December 31, 2024",
+            location: "Grand Ballroom",
+            price: "$75",
+            priceValue: 75,
+            description: "Ring in the New Year with music, dancing, and champagne.",
+            time: "9 PM - 2 AM",
+            organizer: "Party Planners Inc",
+            contact: "+1 (555) 400-2000"
+        },
+        {
+            id: 3,
+            name: "Tech Conference 2024",
+            type: "conference",
+            date: "2024-09-20",
+            dateDisplay: "September 20, 2024",
+            location: "Convention Center",
+            price: "$200",
+            priceValue: 200,
+            description: "Annual technology conference with industry leaders and innovators.",
+            time: "9 AM - 6 PM",
+            organizer: "Tech Association",
+            contact: "+1 (555) 400-3000"
+        },
+        {
+            id: 4,
+            name: "Live Concert - Rock Night",
+            type: "concert",
+            date: "2024-06-10",
+            dateDisplay: "June 10, 2024",
+            location: "Arena Stadium",
+            price: "$80",
+            priceValue: 80,
+            description: "Experience the best rock bands live on stage.",
+            time: "7 PM - 11 PM",
+            organizer: "Concert Productions",
+            contact: "+1 (555) 400-4000"
+        },
+        {
+            id: 5,
+            name: "Food & Wine Festival",
+            type: "festival",
+            date: "2024-08-05",
+            dateDisplay: "August 5, 2024",
+            location: "Harbor Front",
+            price: "$35",
+            priceValue: 35,
+            description: "Celebrate culinary excellence with food tastings and wine pairings.",
+            time: "11 AM - 8 PM",
+            organizer: "Culinary Guild",
+            contact: "+1 (555) 400-5000"
+        },
+        {
+            id: 6,
+            name: "Weekend Beach Party",
+            type: "party",
+            date: "2024-07-01",
+            dateDisplay: "July 1, 2024",
+            location: "Sunset Beach",
+            price: "Free",
+            priceValue: 0,
+            description: "Join us for a fun beach party with DJ, games, and bonfires.",
+            time: "4 PM - Midnight",
+            organizer: "Beach Events",
+            contact: "+1 (555) 400-6000"
+        }
+    ],
+
+    marketplace: [
+        {
+            id: 1,
+            title: "Professional Photography Services",
+            category: "services",
+            description: "Expert photography for weddings, events, and portraits.",
+            price: "Starting at $500",
+            contact: "photo@example.com",
+            postedDate: "2024-01-15",
+            seller: "Pro Photos Studio"
+        },
+        {
+            id: 2,
+            title: "2020 Toyota Camry",
+            category: "vehicles",
+            description: "Well-maintained sedan, low mileage, single owner.",
+            price: "$18,500",
+            contact: "+1 (555) 500-1000",
+            postedDate: "2024-01-20",
+            seller: "John Doe"
+        },
+        {
+            id: 3,
+            title: "Modern Downtown Apartment",
+            category: "real-estate",
+            description: "2 bedroom apartment in prime location with great amenities.",
+            price: "$2,000/month",
+            contact: "realty@example.com",
+            postedDate: "2024-01-18",
+            seller: "City Realty"
+        },
+        {
+            id: 4,
+            title: "Handmade Furniture Collection",
+            category: "products",
+            description: "Custom wooden furniture crafted with premium materials.",
+            price: "Varies by item",
+            contact: "+1 (555) 500-2000",
+            postedDate: "2024-01-22",
+            seller: "Wood Crafters"
+        },
+        {
+            id: 5,
+            title: "Web Development Services",
+            category: "services",
+            description: "Full-stack development, responsive design, SEO optimization.",
+            price: "Starting at $1,000",
+            contact: "dev@webstudio.com",
+            postedDate: "2024-01-25",
+            seller: "WebStudio"
+        },
+        {
+            id: 6,
+            title: "Gaming Laptop - High Performance",
+            category: "products",
+            description: "RTX 3070, 16GB RAM, 1TB SSD, perfect for gaming and work.",
+            price: "$1,200",
+            contact: "+1 (555) 500-3000",
+            postedDate: "2024-01-28",
+            seller: "Tech Trader"
+        }
+    ]
+};
